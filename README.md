@@ -1,16 +1,20 @@
-## Hi there 👋
+Olá, eu sou o Thiago Denner
 
-<!--
-**T-DENNER/T-DENNER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (UNIP), em Belém (PA), em transição para QA e Dados. Trabalho com atendimento ao cliente desde 2019 e estou migrando para a área de tecnologia, com foco em qualidade de software e qualidade de dados.
 
-Here are some ideas to get you started:
+Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python e Pandas
+- SQL
+- Git e GitHub
+- Qualidade de Software e testes
+- Estudando: Excel e Power BI
+
+Projetos em destaque
+
+- Data QA Validador — validador automatizado de qualidade de dados em Python (Pandas) que detecta valores nulos, registros duplicados e divergências, gerando relatório de erros em Excel: https://github.com/T-DENNER/data-qa-validador
+- Sistema Bancário Simples — sistema bancário em Python no terminal, com regras de negócio e validações de depósito, saque e extrato: https://github.com/T-DENNER/sistema-bancario-simples-python
+
+Contato
+
+LinkedIn: https://www.linkedin.com/in/thiago-denner-168b4b174
