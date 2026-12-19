@@ -1,5 +1,4 @@
-#
-Olá, eu sou o Thiago Denner
+# Olá, eu sou o Thiago Denner
 
 Estudante de Análise e Desenvolvimento de Sistemas (UNIP), em Belém (PA), em transição para QA e Dados. Trabalho com atendimento ao cliente desde 2019 e estou migrando para a área de tecnologia, com foco em qualidade de software e qualidade de dados.
 
